@@ -1,0 +1,12 @@
+# =============================================================================
+# EXAMPLE TFVARS — Copy this to terraform.tfvars and fill in your values
+# =============================================================================
+# cp terraform.tfvars.example terraform.tfvars
+# =============================================================================
+
+aws_region  = "ap-south-1"
+bucket_name = "your-globally-unique-bucket-name"
+environment = "Dev"
+
+# Your email for billing alarm notifications
+billing_alarm_email = "your-email@example.com"

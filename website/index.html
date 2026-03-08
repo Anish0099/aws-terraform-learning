@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anish's AWS Learning Journey</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            text-align: center;
+            padding: 2rem;
+            max-width: 800px;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(90deg, #ff9a9e, #fad0c4, #a18cd1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .subtitle {
+            font-size: 1.3rem;
+            color: #b8b8d4;
+            margin-bottom: 2rem;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2rem;
+            margin: 1rem 0;
+            backdrop-filter: blur(10px);
+        }
+        .tech-stack {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .tech-badge {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.5rem 1.5rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .progress {
+            margin-top: 2rem;
+        }
+        .progress-bar {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            height: 20px;
+            margin-top: 0.5rem;
+            overflow: hidden;
+        }
+        .progress-fill {
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            height: 100%;
+            width: 12.5%;
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+        .week-info {
+            color: #a18cd1;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+        .footer {
+            margin-top: 2rem;
+            color: #666;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hello from AWS!</h1>
+        <p class="subtitle">Anish's Cloud & DevOps Learning Journey</p>
+
+        <div class="card">
+            <h2>Week 1 - Project 1</h2>
+            <p style="margin-top: 0.5rem; color: #b8b8d4;">
+                S3 Static Website Hosting with Terraform
+            </p>
+            <div class="tech-stack">
+                <span class="tech-badge">AWS S3</span>
+                <span class="tech-badge">Terraform</span>
+                <span class="tech-badge">HTML/CSS</span>
+                <span class="tech-badge">IAM</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>What I Learned</h2>
+            <ul style="text-align: left; margin-top: 1rem; line-height: 2;">
+                <li>S3 bucket creation & static website hosting</li>
+                <li>Bucket policies for public access</li>
+                <li>S3 versioning & lifecycle rules</li>
+                <li>Terraform variables, outputs & tfvars</li>
+                <li>Billing alarms to stay safe on Free Tier</li>
+            </ul>
+        </div>
+
+        <div class="progress">
+            <strong>AWS Mastery Progress</strong>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            <p class="week-info">Week 1 of 8 — Foundation Phase</p>
+        </div>
+
+        <p class="footer">
+            Deployed with Terraform | Hosted on Amazon S3 | ap-south-1
+        </p>
+    </div>
+</body>
+</html>
